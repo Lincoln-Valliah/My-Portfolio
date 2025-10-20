@@ -1,0 +1,151 @@
+/* Complete CSS for Lincoln M.K. Valliah Portfolio */
+
+/* General Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background-color: #004d40;
+  color: white;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0.5rem 0;
+  font-size: 2.2rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+/* Profile Photo */
+header img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 1rem auto;
+  border: 4px solid #fff;
+  max-width: 100%;
+}
+
+/* Section Styling */
+section {
+  background: white;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  border-radius: 8px;
+  max-width: 900px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+  color: #004d40;
+  border-bottom: 2px solid #004d40;
+  padding-bottom: 0.3rem;
+}
+
+/* Project Styling */
+.project {
+  margin-bottom: 1.5rem;
+}
+
+.project img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 0.6rem;
+}
+
+.project h3 {
+  margin: 0.4rem 0;
+  color: #00796b;
+}
+
+.project p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* List Styling */
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+ul li {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+ul li:last-child {
+  border-bottom: none;
+}
+
+/* Strong & Emphasis */
+strong {
+  color: #00796b;
+}
+
+em {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Contact Section */
+#contact p {
+  margin: 0.5rem 0;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: #004d40;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header {
+    padding: 1.5rem;
+  }
+
+  header img {
+    width: 120px;
+    height: 120px;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  section {
+    padding: 1rem;
+    margin: 1rem;
+  }
+
+  .project h3 {
+    font-size: 1.1rem;
+  }
+
+  .project p {
+    font-size: 0.9rem;
+  }
+}
